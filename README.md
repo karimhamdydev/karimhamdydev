@@ -22,7 +22,7 @@
 
 <h4 style="font-size:18px;">Personal Projects</h4>
 <p style="font-size:14px;">
-- <b><a href="https://fplprediction.vercel.app/">FPL Prediction</a></b> – Fantasy Premier League predictions using ML models. *(Private repo)*
+- <b><a href="https://fplprediction.vercel.app/">FPL Prediction</a></b> – Fantasy Premier League predictions game
 </p>
 
 <h4 style="font-size:18px;">Professional Work</h4>
