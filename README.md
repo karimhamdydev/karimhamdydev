@@ -18,6 +18,7 @@
 
 ---
 
+<!-- Header Banner 
 <h3 style="font-size:22px;">Projects & Work</h3>
 
 <h4 style="font-size:18px;">Personal Projects</h4>
@@ -29,7 +30,7 @@
 <p style="font-size:14px;">
 - <b><a href="https://www.neironhub.ai/">NeironHub</a></b> – AI-powered platform for connecting experts and projects. Full-stack & AI developer at the company.
 </p>
-
+-->
 <h4 style="font-size:18px;">Public Projects</h4>
 <p style="font-size:14px;">
 - <b><a href="https://github.com/karimhamdydev/traffic-sign-recog-GTSRB">Traffic Sign Recognition (GTSRB)</a></b> – Computer vision model handling class imbalance. <br>
